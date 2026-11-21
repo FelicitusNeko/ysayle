@@ -22,7 +22,7 @@ RESTRICT="mirror strip"
 
 RDEPEND="
 	media-libs/libsdl2
-	media-libs/sdl2-image
+	media-libs/sdl2-image[png]
 	media-libs/sdl2-ttf
 	dev-libs/openssl
 "
